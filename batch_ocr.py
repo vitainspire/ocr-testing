@@ -8,7 +8,7 @@ Usage (on the instance, after `scp -r images/ ec2-user@<ip>:~/test_images/`):
     python3 batch_ocr.py ~/test_images --output results.json
 
 Usage (from your machine, through a tunnel):
-    ssh -i handwritten.pem -L 8000:127.0.0.1:8000 ec2-user@13.49.196.35
+    ssh -i handwritten.pem -L 8000:127.0.0.1:8000 ec2-user@ip address
     python batch_ocr.py ./images --endpoint http://127.0.0.1:8000 --output results.json
 """
 
